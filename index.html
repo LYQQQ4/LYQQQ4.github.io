@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>林彦琦简历</title>
+    <style>
+        h1 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #333;
+        }
+
+        h2 span {
+            font-weight: normal;
+            color: #666;
+            font-size: 16px;
+            margin-left: 8px;
+        }
+
+        ::selection {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        body,
+        li,
+        p {
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            padding: 40px 20px;
+        }
+
+        .resume-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .profile-header {
+            text-align: center;
+        }
+
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            padding: 10px 24px;
+            background-color: #2563eb;
+            color: #ffffff;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+            text-decoration: none;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            margin-bottom: 16px;
+            object-fit: cover;
+        }
+
+        .edu-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+        .edu-table th {
+            background-color: #f8f9fa;
+            text-align: left;
+            padding: 12px;
+            border-bottom: 2px solid #dee2e6;
+            font-weight: 600;
+        }
+
+        .edu-table td {
+            padding: 12px;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        .edu-table tr:hover {
+            background-color: #f8f9fa;
+        }
+
+        .experience-list {
+            list-style: none;
+            margin-left: 0;
+            padding-left: 0;
+        }
+
+        .experience-list li {
+            padding: 12px 0 12px 16px;
+            border-bottom: 1px dashed #ddd;
+            position: relative;
+        }
+
+        .experience-list li:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 16px;
+            width: 6px;
+            height: 6px;
+            background-color: #2563eb;
+            border-radius: 50%;
+            margin-left: -16px;
+        }
+
+        .intro-box {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+
+        .intro-box p {
+            margin-bottom: 12px;
+        }
+
+        .intro-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .resume-footer {
+            text-align: center;
+            margin-top: 32px;
+            border-top: 1px solid #eee;
+            padding: 16px 0 0;
+            font-size: 13px;
+            color: #999;
+        }
+
+        @media (max-width: 600px) {
+            .resume-card {
+                padding: 24px;
+                border-radius: 8px;
+            }
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #0f172a;
+            }
+
+            .resume-card {
+                background-color: #111827;
+                box-shadow: 0 2px 20px rgba(0,0,0,0.35);
+            }
+
+            h1,
+            h2,
+            li,
+            p,
+            b,
+            .profile-header,
+            .resume-footer {
+                color: #e5e7eb;
+            }
+
+            h2 {
+                border-bottom-color: #374151;
+            }
+
+            h2 span {
+                color: #9ca3af;
+            }
+
+            a {
+                color: #93c5fd;
+            }
+
+            a:hover {
+                color: #bfdbfe;
+            }
+
+            .btn-primary {
+                background-color: #1d4ed8;
+                color: #ffffff;
+                box-shadow: 0 4px 14px rgba(29, 78, 216, 0.35);
+            }
+
+            .btn-primary:hover {
+                background-color: #2563eb;
+                box-shadow: 0 6px 18px rgba(37, 99, 235, 0.45);
+            }
+
+            .edu-table th {
+                background-color: #1f2937;
+                border-bottom-color: #374151;
+                color: #e5e7eb;
+            }
+
+            .edu-table td {
+                border-bottom-color: #374151;
+                color: #e5e7eb;
+            }
+
+            .edu-table tr:hover {
+                background-color: #1f2937;
+            }
+
+            .experience-list li {
+                border-bottom-color: #374151;
+            }
+
+            .experience-list li:before {
+                background-color: #60a5fa;
+            }
+
+            .intro-box {
+                background-color: #1f2937;
+                border-left-color: #60a5fa;
+            }
+
+            .resume-footer {
+                border-top-color: #374151;
+                color: #9ca3af;
+            }
+        }
+
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            .btn-primary {
+                display: none;
+            }
+
+            h2 {
+                border-bottom-color: #000;
+            }
+
+            a {
+                color: #000;
+                text-decoration: none;
+            }
+
+            a[href]:after {
+                content: " (" attr(href) ")";
+            }
+
+            a[href^="tel"]:after,
+            a[href^="mailto"]:after {
+                content: "";
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="resume-card">
+        <div class="profile-header">
+            <h1>林彦琦</h1>
+            <img src="self.jpg" class="avatar" alt="孙辞海个人照片">
+            <p><a href="form.html" class="btn-primary">表单链接</a></p>
+        </div>
+        <hr>
+        <ul>
+            <li>
+                <b>性别：</b>男
+            </li>
+            <li>
+                <b>电话：</b><a href="http://www.baidu.com" target="_blank">12312341234</a>
+            </li>
+            <li>
+                <b>邮箱：</b><a href="mailto:24057017@edu.suibe.edu.com">24057017@edu.suibe.edu.com</a>
+            </li>
+            <li>
+                <b>生日：</b>2025.12.21
+            </li>
+            <li>
+                <b>兴趣：</b>...
+            </li>
+        </ul>
+        <hr>
+        <h2>教育背景 <span>Education</span></h2>
+        <table class="edu-table">
+            <tr>
+                <th>时间</th>
+                <th>学校</th>
+                <th>职务</th>
+            </tr>
+            <tr>
+                <td>2222</td>
+                <td>2222</td>
+                <td>2222</td>
+            </tr>
+            <tr>
+                <td>3333</td>
+                <td>3333</td>
+                <td>3333</td>
+            </tr>
+        </table>
+        <h2>工作经验 <span>Experience</span></h2>
+        <ul class="experience-list">
+            <li>
+                <strong>前端开发实习生</strong> | 某科技公司 | 2024.07 - 2024.09
+                <p>负责页面组件开发与样式调整，配合设计和后端完成基础功能联调。</p>
+            </li>
+            <li>
+                <strong>网页维护助理</strong> | 校园工作室 | 2023.10 - 2024.06
+                <p>参与活动页面更新与内容维护，整理常用页面模板并优化信息展示结构。</p>
+            </li>
+            <li>
+                <strong>项目协作成员</strong> | 学生创新团队 | 2023.03 - 2023.09
+                <p>负责资料收集、页面排版和基础前端支持，协助团队按时完成演示页面。</p>
+            </li>
+            <li>
+                <strong>内容整理与发布</strong> | 社团宣传组 | 2022.09 - 2023.02
+                <p>整理活动文案与图片素材，协助完成线上发布和信息同步。</p>
+            </li>
+        </ul>
+        <h2>自我介绍 <span>Introduction</span></h2>
+        <div class="intro-box">
+            <p>我是一个以结果导向为核心的前端学习者，擅长把需求快速转化为清晰、可阅读的页面结构。</p>
+            <p>在前端基础、页面排版和样式细化方面有较强的动手能力，能够配合完成 HTML、CSS 相关开发，并注重细节和整体视觉一致性。</p>
+            <p>做事风格认真稳定，习惯先理清结构再逐步优化实现，面对任务会保持耐心和责任感，持续把页面效果和用户体验做好。</p>
+        </div>
+        <footer class="resume-footer">林彦琦 | 个人简历</footer>
+    </div>
+</body>
+
+</html>
